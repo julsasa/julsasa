@@ -77,7 +77,7 @@ I believe data analytics should go beyond reporting numbers. The goal is to turn
 ## 📫 Connect With Me
 
 - [GitHub Portfolio](https://github.com/julsasa/business-intelligence)
-- LinkedIn: [Add your LinkedIn profile link here](https://www.linkedin.com/in/juli%C3%A1n-santiago-s%C3%A1nchez-4a5660b9/)
+- LinkedIn:(https://www.linkedin.com/in/juli%C3%A1n-santiago-s%C3%A1nchez-4a5660b9/)
 
 ---
 
